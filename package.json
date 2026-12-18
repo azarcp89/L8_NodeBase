@@ -1,0 +1,24 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon env-runner.js development",
+    "build": "node env-runner.js production",
+    "deploy": "node env-runner.js domain",
+    "bcrypt": "node hashing/bcrypt.js",
+    "use": "node use.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
